@@ -411,7 +411,7 @@ class Ship {
  */
 class Board {
 	// Cell colors
-	static INITIAL_COLOR = '#bbbbbb'; // Neutral color
+	static INITIAL_COLOR = 'yellow'; // Neutral color
 	static MISS_COLOR = '#006994';    // This reveals WATER
 	static HIT_COLOR = 'red';         // This reveals a ship
 	static COORD_COLOR = 'black';     // Edge cells
